@@ -15,7 +15,7 @@ import FooterModel from "./FooterModel";
 import RoleCard from "./RoleCard";
 import Year from "./Year";
 
-const NOW = new Set(["building-manager", "parking-ops", "grader", "lsc-secretary"]);
+const NOW = new Set(["ecs", "parking-ops", "grader", "lsc-secretary"]);
 
 function Role({ it }: { it: Item }) {
   return <RoleCard it={it} accent={domainById[it.domain]?.color} />;
@@ -63,7 +63,7 @@ export default function Sections() {
             <ul className="roles">{now.map((r) => <Role key={r.id} it={r} />)}</ul>
           </div>
           <div>
-            <p className="exp-col-hd">Before · Hyderabad</p>
+            <p className="exp-col-hd">Before</p>
             <ul className="roles">{before.map((r) => <Role key={r.id} it={r} />)}</ul>
           </div>
         </div>
