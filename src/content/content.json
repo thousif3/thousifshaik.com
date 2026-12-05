@@ -318,19 +318,23 @@
       "kind": "project",
       "domain": "product",
       "title": "Wireless EV Charging Marketing Strategy",
-      "subtitle": "Project plan for a marketing and brand strategy",
-      "date": "2026 · Informatics Project Management (INFO-B 505)",
+      "subtitle": "Brand strategy for wireless EV charging in ambulance services",
+      "date": "Spring 2026 · Informatics Project Management (INFO-B 505)",
       "status": "Completed",
-      "summary": "A course project plan for a marketing and brand design strategy for wireless EV charging infrastructure, taken from scope to budget to a final presentation.",
+      "summary": "A six-person course project that planned a marketing and brand design strategy for wireless EV charging (DWPT) for ambulance services, run with a WBS, budget, risk register and communications plan from kickoff on Jan 16 to the final presentation on May 8, 2026.",
       "bullets": [
-        "Wrote the scope statement and built a work breakdown structure (WBS) of deliverables.",
-        "Planned a $344,850 project budget and a messaging framework for target audiences.",
-        "Presented the full plan in a final presentation."
+        "My role: strategy and documentation. I worked on the messaging framework and go-to-market toolkit, wrote up lessons learned and compiled the final report.",
+        "Budget: a $313,500 direct cost baseline plus a 10% contingency reserve of $31,350, for a $344,850 scheduled budget.",
+        "Risk register of 12 risks scored by likelihood, impact and detectability; I co-owned the technology perception, competitive messaging and secondary research risks.",
+        "Six WBS deliverables over four phases: industry research, brand strategy, visual identity, educational materials, a go-to-market toolkit and the final report."
       ],
       "stack": [
-        "Scope statement",
         "WBS",
-        "Budget planning"
+        "Budget planning",
+        "Risk register (RPN)",
+        "Communications plan",
+        "SharePoint",
+        "Figma"
       ],
       "links": []
     },
@@ -369,7 +373,7 @@
       "domain": "ops",
       "title": "CE Building Manager & Operations Team Member",
       "org": "IU Indianapolis",
-      "date": "Current",
+      "date": "Sep 2025 – Sep 2026",
       "summary": "On-campus building operations role.",
       "bullets": [
         "Managed daily facility operations, staff scheduling and event coordination for a high-traffic campus center after a promotion from Event Staff.",
@@ -430,7 +434,7 @@
       "domain": "community",
       "title": "VP & Technical Project Lead, Neural Nexus · ACM Membership Chair",
       "org": "CBIT · Hyderabad",
-      "date": "2023 – 2024",
+      "date": "Nov 2023 – Aug 2025",
       "summary": "Led CBIT's AI/ML student club and served on the ACM chapter's leadership.",
       "bullets": [
         "Organized \"Bits and Bots: De-mystifying AI & ML\" with LearnWolf (Oct 2023).",
