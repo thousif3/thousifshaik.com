@@ -15,7 +15,7 @@ import FooterModel from "./FooterModel";
 import RoleCard from "./RoleCard";
 import Year from "./Year";
 
-const NOW = new Set(["building-manager", "parking-ops", "grader", "lsc-secretary"]);
+const NOW = new Set(["ecs", "building-manager", "parking-ops", "grader", "lsc-secretary"]);
 
 function Role({ it }: { it: Item }) {
   return <RoleCard it={it} accent={domainById[it.domain]?.color} />;

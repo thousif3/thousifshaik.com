@@ -76,7 +76,9 @@
         "Gemini",
         "Tailscale",
         "Ubuntu",
-        "GitHub Actions"
+        "GitHub Actions",
+        "GPT-4o",
+        "DeepSeek V3"
       ],
       "links": [
         {
@@ -99,13 +101,16 @@
       "bullets": [
         "Deployed on Cloudflare Pages; streams the latest stories with archive pages and flat geometric SVG glyphs instead of photos.",
         "Designed for $0 running cost; AI summaries are planned through a model gateway that prefers local models and falls back to cloud.",
-        "Built by looping with Claude Code, then reviewed and directed by hand."
+        "Built by looping with Claude Code, then reviewed and directed by hand.",
+        "Refreshes every three hours from a Python pipeline on my own mini PC server, with an uptime monitor that emails me if a cycle fails."
       ],
       "stack": [
         "Cloudflare Pages",
         "JavaScript",
         "LLM gateway",
-        "Claude Code"
+        "Claude Code",
+        "Astro",
+        "Python"
       ],
       "links": [
         {
@@ -309,6 +314,27 @@
       ]
     },
     {
+      "id": "wireless-ev",
+      "kind": "project",
+      "domain": "product",
+      "title": "Wireless EV Charging Marketing Strategy",
+      "subtitle": "Project plan for a marketing and brand strategy",
+      "date": "2026 · Informatics Project Management (INFO-B 505)",
+      "status": "Completed",
+      "summary": "A course project plan for a marketing and brand design strategy for wireless EV charging infrastructure, taken from scope to budget to a final presentation.",
+      "bullets": [
+        "Wrote the scope statement and built a work breakdown structure (WBS) of deliverables.",
+        "Planned a $344,850 project budget and a messaging framework for target audiences.",
+        "Presented the full plan in a final presentation."
+      ],
+      "stack": [
+        "Scope statement",
+        "WBS",
+        "Budget planning"
+      ],
+      "links": []
+    },
+    {
       "id": "talon-chat",
       "kind": "project",
       "domain": "eng",
@@ -326,6 +352,18 @@
       "links": []
     },
     {
+      "id": "ecs",
+      "kind": "role",
+      "domain": "ops",
+      "title": "Event Services Facilities Coordinator",
+      "org": "Event and Conference Services · IU Indianapolis",
+      "date": "Nov 2026 – present",
+      "summary": "Part-time facilities coordinator for campus events at IU Indianapolis.",
+      "bullets": [
+        "Coordinate event setup and breakdown, staff scheduling and quality control across campus event venues."
+      ]
+    },
+    {
       "id": "building-manager",
       "kind": "role",
       "domain": "ops",
@@ -333,7 +371,10 @@
       "org": "IU Indianapolis",
       "date": "Current",
       "summary": "On-campus building operations role.",
-      "bullets": []
+      "bullets": [
+        "Managed daily facility operations, staff scheduling and event coordination for a high-traffic campus center after a promotion from Event Staff.",
+        "Resolved real-time issues and kept shift handoff protocols across concurrent events, so operations stayed continuous and staff accountable."
+      ]
     },
     {
       "id": "parking-ops",
@@ -353,7 +394,9 @@
       "org": "Luddy School · IU Indianapolis",
       "date": "Fall 2026",
       "summary": "Grades coursework for the analysis of algorithms course.",
-      "bullets": []
+      "bullets": [
+        "Grade written homework in Gradescope for Problems 1, 2 and 4 (60 of 100 points), sharing the workload with a co-grader."
+      ]
     },
     {
       "id": "lsc-secretary",
@@ -377,7 +420,8 @@
         "Coordinated 200+ recruitment drives for about 200 companies and 6,000 students across the CSE and AI&ML departments.",
         "Managed relationships with recruiting companies across product, IT, consulting and services.",
         "Built placement tracking systems and maintained company contact databases to streamline the recruiting pipeline.",
-        "Awarded a gold plaque by the CBIT Principal and a formal Certificate of Appreciation."
+        "Awarded a gold plaque by the CBIT Principal and a formal Certificate of Appreciation.",
+        "Prepared weekly status reports, dashboards and executive-ready presentations to summarize program health, risks and outcomes for institutional leadership."
       ]
     },
     {
@@ -391,7 +435,9 @@
       "bullets": [
         "Organized \"Bits and Bots: De-mystifying AI & ML\" with LearnWolf (Oct 2023).",
         "Membership Chairperson and General Secretary, ACM CBIT Chapter 2023–24.",
-        "Organized workshops and seminars; attended the ACM India Regional Chapter Summit (Oct 2024)."
+        "Organized workshops and seminars; attended the ACM India Regional Chapter Summit (Oct 2024).",
+        "Led Agile planning and end-to-end execution of a 500+ participant technical hackathon, coordinating teams across design, logistics, technology and delivery.",
+        "Recruited and onboarded 20+ contributors with structured onboarding documentation, and kept risk logs and decision records across the project."
       ]
     },
     {
@@ -423,7 +469,7 @@
       "title": "MS Computer Science",
       "org": "Indiana University Indianapolis · Luddy School",
       "date": "Expected May 2027 · GPA 3.83",
-      "summary": "Graduate study in computer science, including security engineering."
+      "summary": "Graduate study in computer science, including security engineering. Coursework includes Informatics Project Management (INFO-B 505), Cloud Computing and Applications (CSCI 516) and Interaction Design Methods (H543)."
     },
     {
       "id": "be-cs",
@@ -431,7 +477,7 @@
       "domain": "ai",
       "title": "BE Computer Science (AI & ML)",
       "org": "CBIT · Osmania University",
-      "date": "",
+      "date": "2021 – 2025",
       "summary": "Undergraduate degree in computer science specializing in artificial intelligence and machine learning."
     },
     {
@@ -439,7 +485,7 @@
       "kind": "cert",
       "domain": "product",
       "title": "Certified ScrumMaster (CSM)",
-      "org": "Scrum Alliance",
+      "org": "Scrum Alliance · Jun 2025",
       "summary": "Agile delivery, sprint facilitation and removing impediments for Scrum teams."
     },
     {
@@ -447,8 +493,32 @@
       "kind": "cert",
       "domain": "product",
       "title": "Certified Scrum Product Owner (CSPO)",
-      "org": "Scrum Alliance",
+      "org": "Scrum Alliance · Jun 2025",
       "summary": "Product ownership: backlog, prioritization and maximizing value delivered."
+    },
+    {
+      "id": "claude-ai-fluency",
+      "kind": "cert",
+      "domain": "ai",
+      "title": "Claude Academy: AI Fluency: Framework and Foundations",
+      "org": "Anthropic · Dec 2026",
+      "summary": "Anthropic's course on the AI Fluency framework for working with AI effectively and responsibly."
+    },
+    {
+      "id": "claude-101",
+      "kind": "cert",
+      "domain": "ai",
+      "title": "Claude Academy: Claude 101",
+      "org": "Anthropic · Dec 2026",
+      "summary": "Anthropic's introductory course on using Claude."
+    },
+    {
+      "id": "openai-ai-foundations",
+      "kind": "cert",
+      "domain": "ai",
+      "title": "OpenAI Academy: AI Foundations",
+      "org": "OpenAI · Dec 2026",
+      "summary": "OpenAI's introductory course on AI foundations."
     },
     {
       "id": "cpc-gold",
@@ -541,6 +611,13 @@
       "domain": "product",
       "title": "OKRs, KPIs & A/B testing",
       "summary": "Defining metrics, tracking KPIs and running experiments."
+    },
+    {
+      "id": "sk-scope",
+      "kind": "skill",
+      "domain": "product",
+      "title": "Scope, WBS & budget planning",
+      "summary": "Scope statements, work breakdown structures and project budgets."
     },
     {
       "id": "sk-user-research",
