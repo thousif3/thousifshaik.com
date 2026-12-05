@@ -287,7 +287,7 @@
       "subtitle": "Predicting appointment no-shows",
       "date": "Spring 2026 · Engineering Cloud Computing",
       "status": "Completed",
-      "summary": "A three-tier microservice system that predicts which patients are likely to miss appointments, so a clinic can act before the revenue is lost. A dashboard flags high flight-risk patients, backed by a Node.js orchestrator and a Python service that serves a scikit-learn Random Forest model.",
+      "summary": "A three-tier microservice system that predicts which patients are likely to miss appointments, so a clinic can act before the revenue is lost. A dashboard flags high flight-risk patients, backed by a Node.js orchestrator and a Python service that serves an XGBoost no-show model.",
       "bullets": [
         "Presentation: a Next.js 15 dashboard with client-side filtering and risk-tiered alerts for patients whose predicted no-show probability is above 0.7.",
         "Logic: a Node.js and Express orchestrator that runs the PostgreSQL queries and calls the AI service over REST.",
