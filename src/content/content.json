@@ -291,7 +291,8 @@
       "bullets": [
         "Presentation: a Next.js 15 dashboard with client-side filtering and risk-tiered alerts for patients whose predicted no-show probability is above 0.7.",
         "Logic: a Node.js and Express orchestrator that runs the PostgreSQL queries and calls the AI service over REST.",
-        "Intelligence: a FastAPI service wrapping a serialized scikit-learn Random Forest. Inputs include the lead time between booking and appointment, age and gender, and prior no-show history when available.",
+        "Intelligence: a FastAPI service wrapping a serialized scikit-learn pipeline with an XGBoost classifier (Random Forest as a fallback). Inputs include patient age, distance, prior no-shows, appointment hour, days until the appointment, whether a reminder was sent, chronic conditions, weather and insurance type.",
+        "Model results: trained on 10,000 generated appointment records, it scores 0.69 ROC-AUC on a 20% held-out test set and 0.70 in 5-fold cross-validation.",
         "Data: a PostgreSQL schema with Admin, Staff and Doctor roles ready for access control, plus a seed script that generates 600+ mock patient records. No real patient data."
       ],
       "stack": [
@@ -304,6 +305,7 @@
         "Python",
         "FastAPI",
         "scikit-learn",
+        "XGBoost",
         "Pandas"
       ],
       "links": [
