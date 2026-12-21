@@ -405,16 +405,6 @@
       ]
     },
     {
-      "id": "lsc-secretary",
-      "kind": "role",
-      "domain": "community",
-      "title": "Secretary, LSC",
-      "org": "IU Indianapolis",
-      "date": "Until Nov 2026",
-      "summary": "Served as secretary of the LSC student organization.",
-      "bullets": []
-    },
-    {
       "id": "cpc",
       "kind": "role",
       "domain": "product",
