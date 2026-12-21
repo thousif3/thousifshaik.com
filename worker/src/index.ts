@@ -37,7 +37,7 @@ function buildProfile(): string {
   const lines: string[] = [
     `Name: ${p.name}`,
     `Studying: ${p.degree}, graduating ${p.gradTerm}. Based in ${p.city}.`,
-    `Availability: ${p.openTo} Work authorization: ${p.workAuth}.`,
+    `Availability: ${p.openTo}`,
     `Contact: ${p.email}`,
     "",
   ];

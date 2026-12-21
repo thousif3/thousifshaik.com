@@ -35,11 +35,8 @@ export type Person = {
   gpa: string;
   city: string;
   timeZone: string;
-  workAuth: string;
   openTo: string;
   email: string;
-  phone: string;
-  phoneHref: string;
   linkedin: string;
   github: string;
   resumePdf: string | null;

@@ -17,10 +17,10 @@ export default function Resume() {
       <header>
         <h1>{person.name}</h1>
         <p>
-          {person.city} · <a href={`mailto:${person.email}`}>{person.email}</a> · {person.phone} ·{" "}
+          {person.city} · <a href={`mailto:${person.email}`}>{person.email}</a> ·{" "}
           <a href={person.linkedin}>LinkedIn</a> · <a href={person.github}>GitHub</a>
         </p>
-        <p>CSM · CSPO · {person.workAuth}</p>
+        <p>CSM · CSPO</p>
       </header>
 
       <section>

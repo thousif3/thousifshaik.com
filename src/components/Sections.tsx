@@ -119,13 +119,12 @@ export default function Sections() {
           Building something that has to <em>actually work?</em>
         </h2>
         <p className="contact-sub reveal">
-          {person.openTo} {person.workAuth}.
+          {person.openTo}
         </p>
         <p className="contact-links reveal">
           <a className="btn-p" href={`mailto:${person.email}`}>✉ {person.email}</a>
           <a className="btn-s" href={person.linkedin} target="_blank" rel="noopener">LinkedIn ↗</a>
           <a className="btn-s" href={person.github} target="_blank" rel="noopener">GitHub ↗</a>
-          <a className="btn-s" href={person.phoneHref}>{person.phone}</a>
           <Link className="btn-s" href="/resume/">Résumé ↗</Link>
         </p>
       </section>
