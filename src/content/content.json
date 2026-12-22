@@ -66,6 +66,7 @@
         "Original pipeline: job APIs, LLM scoring, Gmail OAuth, Telegram alerts, CRM sync, a network graph and daily reporting, shipped in phased releases.",
         "Added a LiteLLM model gateway that routes between local Ollama models and cloud models, a mixture-of-agents engine and a CI/CD pipeline.",
         "Human-in-the-loop by design: it reads and drafts but never sends email or applies to jobs on its own.",
+        "Built with a solo AI-DLC workflow: AI plans and asks questions, I approve each phase, AI builds and tests.",
         "Now the base for a multi-agent security research demo in an independent study at IU Indianapolis."
       ],
       "stack": [
@@ -102,6 +103,7 @@
         "Deployed on Cloudflare Pages; streams the latest stories with archive pages and flat geometric SVG glyphs instead of photos.",
         "Designed for $0 running cost; AI summaries are planned through a model gateway that prefers local models and falls back to cloud.",
         "Built by looping with Claude Code, then reviewed and directed by hand.",
+        "Built with a solo AI-DLC workflow: AI plans and asks questions, I approve each phase, AI builds and tests.",
         "Refreshes every three hours from a Python pipeline on my own mini PC server, with an uptime monitor that emails me if a cycle fails."
       ],
       "stack": [
@@ -712,6 +714,13 @@
       "domain": "ai",
       "title": "Multi-agent systems",
       "summary": "Orchestrating several LLM agents through a model gateway with human approval."
+    },
+    {
+      "id": "sk-aidlc",
+      "kind": "skill",
+      "domain": "ai",
+      "title": "AI-DLC (AWS's AI-Driven Development Life Cycle), applied solo",
+      "summary": ""
     },
     {
       "id": "sk-data",
