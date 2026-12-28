@@ -163,7 +163,7 @@ html.use-custom-cursor .cursor,html.use-custom-cursor .cursor-ring{display:block
 .ov-lab .lab { max-height: calc(100svh - 110px); overflow-y: auto; }
 .lab-answer { margin: 14px 0 0; padding: 14px 16px; border-radius: 12px; background: rgba(10, 18, 32, 0.85); border: 0.5px solid var(--border2); }
 .lab-answer .eyebrow { margin-bottom: 6px; }
-.lab-answer-text { margin: 0; font-size: 14.5px; line-height: 1.65; color: var(--text); white-space: pre-wrap; }
+.lab-answer-text { margin: 0; font-size: 14.5px; line-height: 1.65; color: var(--text); white-space: pre-wrap; overflow-wrap: anywhere; }
 .lab-thinking { margin: 0; font-size: 13px; color: var(--muted2); }
 .lab-ai-note { margin: 10px 0 0; font-size: 11px; color: var(--muted); }
 .lab-err { color: #fbbf24; font-size: 13px; margin: 10px 0 0; }
