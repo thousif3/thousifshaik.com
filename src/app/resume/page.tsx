@@ -1,8 +1,15 @@
 import type { Metadata } from "next";
 import PrintButton from "@/components/PrintButton";
+import { pageMeta } from "@/lib/site";
 import { awards, certs, education, featured, person, roles, skills } from "@/lib/content";
 
-export const metadata: Metadata = { title: "Résumé", description: `${person.name}: résumé.` };
+export const metadata: Metadata = pageMeta({
+  path: "/resume/",
+  title: "Résumé",
+  description: `${person.name}: résumé. ${person.degree} (${person.gradTerm}). Projects, experience, education, skills and certifications.`,
+  siteName: person.name,
+  type: "profile",
+});
 
 export default function Resume() {
   const skillLine = skills.map((s) => s.title).join(" · ");
