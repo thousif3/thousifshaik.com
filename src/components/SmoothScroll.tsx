@@ -64,8 +64,19 @@ export default function SmoothScroll() {
     };
     document.addEventListener("click", onClick, true);
 
+    // Keyboard focus: a control inside a still-hidden .reveal block must be visible right away,
+    // not after the scroll-triggered fade, so the person tabbing can see where focus is.
+    const touch = window.matchMedia("(pointer: coarse)").matches;
+    const onFocusIn = (e: FocusEvent) => {
+      const block = (e.target as Element | null)?.closest?.<HTMLElement>(".reveal");
+      if (!block || Number(gsap.getProperty(block, "opacity")) > 0.98) return;
+      gsap.to(block, { opacity: 1, y: 0, ...(touch ? {} : { filter: "blur(0px)" }), duration: 0.15, ease: "power1.out", overwrite: true });
+    };
+    document.addEventListener("focusin", onFocusIn);
+
     return () => {
       document.removeEventListener("click", onClick, true);
+      document.removeEventListener("focusin", onFocusIn);
       gsap.ticker.remove(tick);
       lenis?.destroy();
       lenis = null;
