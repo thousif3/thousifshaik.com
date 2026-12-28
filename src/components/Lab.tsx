@@ -95,6 +95,7 @@ export default function Lab({ latent, mode }: { latent: Latent | null; mode: "sc
           onChange={(e) => setQ(e.target.value)}
           placeholder={ASK_URL ? "e.g. What did he build with LLMs?" : "e.g. agents that need human approval"}
           autoComplete="off"
+          maxLength={300}
         />
         <button type="submit" className="btn-p" disabled={busy || asking || (!ASK_URL && !latent)}>
           {asking ? "Thinking…" : busy ? (deep ? "Loading model…" : "Embedding…") : ASK_URL ? "Ask →" : "Fly →"}

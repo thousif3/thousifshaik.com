@@ -44,7 +44,9 @@ export const viewport: Viewport = { themeColor: "#020408", width: "device-width"
 const jsonLd = {
   "@context": "https://schema.org",
   "@type": "Person",
+  "@id": `${SITE_URL}/#person`,
   name: person.name,
+  alternateName: [person.short, person.name],
   url: SITE_URL,
   email: `mailto:${person.email}`,
   jobTitle: "AI Systems, Product & Program Management, Operations",
@@ -53,6 +55,17 @@ const jsonLd = {
   address: { "@type": "PostalAddress", addressLocality: "Indianapolis", addressRegion: "IN", addressCountry: "US" },
   hasCredential: ["Certified ScrumMaster (CSM)", "Certified Scrum Product Owner (CSPO)"],
   sameAs: [person.linkedin, person.github],
+};
+
+const siteLd = {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "@id": `${SITE_URL}/#website`,
+  url: SITE_URL,
+  name: person.name,
+  alternateName: [person.short, new URL(SITE_URL).hostname],
+  inLanguage: "en",
+  author: { "@id": `${SITE_URL}/#person` },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
@@ -70,6 +83,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <AmbientField />
         <main id="main">{children}</main>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(siteLd) }} />
         <Analytics />
       </body>
     </html>
