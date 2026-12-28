@@ -230,7 +230,7 @@ html.has-gsap .reveal { opacity: 0; transform: translateY(24px); filter: blur(6p
 .contact-title em { color: var(--cyan); }
 .contact-sub { color: var(--muted2); max-width: 640px; margin: 0 auto 30px; line-height: 1.7; }
 .contact-links { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
-.foot { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; padding: 24px clamp(16px, 4vw, 48px); border-top: 0.5px solid var(--hairline); font-family: var(--mono); font-size: 10px; letter-spacing: 0.06em; color: var(--muted); }
+.foot { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; padding: 24px clamp(16px, 4vw, 48px) 24px 64px; border-top: 0.5px solid var(--hairline); font-family: var(--mono); font-size: 10px; letter-spacing: 0.06em; color: var(--muted); }
 .foot p { margin: 0; }
 
 /* ---------- 404 ---------- */
