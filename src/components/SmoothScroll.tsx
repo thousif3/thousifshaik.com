@@ -21,6 +21,17 @@ export function scrollToTarget(target: string | number | HTMLElement) {
   }
 }
 
+/** Element for a location hash, or null. Uses getElementById so ids like "123" or odd/malformed
+ *  hashes (e.g. "#%E0%A4%A") can never throw the way querySelector(hash) does. */
+function hashTarget(hash: string): HTMLElement | null {
+  if (hash.length < 2) return null;
+  try {
+    return document.getElementById(decodeURIComponent(hash.slice(1)));
+  } catch {
+    return null;
+  }
+}
+
 /** Lenis smooth scroll driven by GSAP's ticker, plus same-page anchor handling. */
 export default function SmoothScroll() {
   const pathname = usePathname();
@@ -43,12 +54,12 @@ export default function SmoothScroll() {
       if (!a) return;
       const url = new URL(a.href, location.href);
       if (url.origin !== location.origin || url.pathname !== location.pathname || !url.hash) return;
-      const el = document.querySelector(url.hash);
+      const el = hashTarget(url.hash);
       if (!el) return;
       e.preventDefault();
       e.stopPropagation();
       window.dispatchEvent(new Event("site:navigate")); // lets the mobile menu close (React never sees this click)
-      scrollToTarget(el as HTMLElement);
+      scrollToTarget(el);
       history.replaceState(null, "", url.hash);
     };
     document.addEventListener("click", onClick, true);
@@ -108,10 +119,10 @@ export default function SmoothScroll() {
     let tries = 0;
     const iv = setInterval(() => {
       tries += 1;
-      const el = location.hash ? document.querySelector(location.hash) : null;
+      const el = hashTarget(location.hash);
       if (el) {
         clearInterval(iv);
-        scrollToTarget(el as HTMLElement);
+        scrollToTarget(el);
       } else if (tries > 15) clearInterval(iv);
     }, 100);
 
